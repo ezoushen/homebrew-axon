@@ -10,10 +10,10 @@
 class Axon < Formula
   desc "Zero-downtime deployment orchestration for Docker + nginx"
   homepage "https://github.com/ezoushen/axon"
-  url "https://github.com/ezoushen/axon/archive/refs/tags/v0.12.2.tar.gz"
-  sha256 "9b2f54736a5d58486192afd682922e61711c8fac802c1d798fa811479e59b12f"  # Generate with: shasum -a 256 v0.1.0.tar.gz
+  url "https://github.com/ezoushen/axon/archive/refs/tags/v0.12.3.tar.gz"
+  sha256 "2e23078702bea1087c02c817a006ff4dd9aff359a8cc606bbf141779f9c3b685"  # Generate with: shasum -a 256 v0.1.0.tar.gz
   license "ISC"
-  version "0.12.2"
+  version "0.12.3"
 
   # Runtime requirements (not installed by Homebrew)
   # These are checked by `axon setup local` command
